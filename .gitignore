@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+divvy_clean_2025.csv
+divvy_parquet/
+hadoop_helper/
+.ipynb_checkpoints/
